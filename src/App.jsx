@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Home from "./pages/Home";
 import Products from "./pages/Products";
 import Contact from "./pages/Contact";
+
 function App() {
   return (
     <BrowserRouter>
@@ -15,4 +16,5 @@ function App() {
     </BrowserRouter>
   );
 }
+
 export default App;
