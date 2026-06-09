@@ -21,3 +21,14 @@ export default App;
 import LoginPage from "./pages/LoginPage";
 // ...
 <Route path="/login" element={<LoginPage />} />;
+import ProtectedRoute from "./components/ProtectedRoute";
+import Dashboard from "./pages/Dashboard";
+// ...
+<Route
+  path="/dashboard"
+  element={
+    <ProtectedRoute>
+      <Dashboard />
+    </ProtectedRoute>
+  }
+/>;
