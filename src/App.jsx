@@ -18,3 +18,6 @@ function App() {
 }
 
 export default App;
+import LoginPage from "./pages/LoginPage";
+// ...
+<Route path="/login" element={<LoginPage />} />;
